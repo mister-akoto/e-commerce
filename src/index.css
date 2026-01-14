@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-primary: var(--primary);
+  --color-secondary: var(--color-secondary);
+}
+
+@layer base {
+  :root{
+    --background: #fff;
+    --primary: #000;
+    --secondary: #fff;
+  }
+}
+
