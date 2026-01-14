@@ -1,17 +1,31 @@
 import { Moon, Search, ShoppingBagIcon, Sun } from 'lucide-react'
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 
 const Header = () => {
   const [isDarkTheme, setIsDarkTheme] = useState(false)
   function toggleTheme(){
     if(!isDarkTheme){
       document.documentElement.classList.add('dark')
+      localStorage.setItem('theme', 'dark')
+      setIsDarkTheme(true)
+    }else{
+      document.documentElement.classList.remove('dark')
+      localStorage.setItem('theme', 'light')
+      setIsDarkTheme(false)
+    }
+  }
+
+  useEffect(()=>{
+    const storedTheme = localStorage.getItem('theme')
+    if(storedTheme==="dark"){
+      document.documentElement.classList.add('dark')
       setIsDarkTheme(true)
     }else{
       document.documentElement.classList.remove('dark')
       setIsDarkTheme(false)
     }
-  }
+
+  },[])
 
 
 
