@@ -40,10 +40,6 @@ const Header = () => {
       <ShoppingBagIcon size={30} className='cursor-pointer'/>
       </div>
     </div>
-      // <div className='flex items-center space-x-2 border rounded-md px-2 py-1'>
-      //   <Search className='' size={20}/>
-      // <input  type="text" placeholder='Search Product'  />
-      // </div>
   )
 }
 
