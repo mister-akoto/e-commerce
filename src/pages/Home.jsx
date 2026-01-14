@@ -3,7 +3,7 @@ import Header from '../components/Header'
 
 const Home = () => {
   return (
-    <div className='min-h-screen '>
+    <div className='min-h-screen bg-background'>
       <Header/>
     </div>
   )
